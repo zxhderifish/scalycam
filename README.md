@@ -20,7 +20,7 @@ These screenshots show the Expo app running in a phone-sized browser with fictio
 **Weight and history.** The weight log combines a number pad with recent entries. History shows daily weights, the seven-day average and calorie intake over the selected period.
 
 <p>
-  <a href="docs/previews/app/weight.png?raw=1"><img src="docs/previews/app/weight.png" width="300" alt="Weight entry screen with a numeric keypad, previous entries and a seven-day average line"></a>
+  <a href="docs/previews/app/weight.png?raw=1"><img src="docs/previews/app/weight.png" width="300" alt="Weight entry screen with 71.4 kg on the keypad, a previous entry of 71.3 kg and the seven-day average line"></a>
   <a href="docs/previews/app/history.png?raw=1"><img src="docs/previews/app/history.png" width="300" alt="Thirty-day history showing a weight trend, daily calorie intake and individual days"></a>
 </p>
 
