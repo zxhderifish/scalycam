@@ -1,0 +1,63 @@
+{
+  "base_size_mm": [
+    188,
+    172,
+    10
+  ],
+  "base_floor_mm": 3.2,
+  "deck_top_mm": 40,
+  "fixed_beam_seat_z_mm": 10,
+  "counterbore_depth_mm": 6.7,
+  "base_xy_bounds_mm": [
+    11,
+    -30,
+    199,
+    142
+  ],
+  "base_volume_cm3": 105.58,
+  "moving_assembly_to_base_after_0p5_down_mm": 17.89,
+  "hx711_envelope_to_moving_assembly_after_0p5_down_mm": 8.3,
+  "hx711_reserved_origin_mm": [
+    147,
+    102.5,
+    3.2
+  ],
+  "hx711_reserved_size_mm": [
+    40,
+    25,
+    13
+  ],
+  "fixed_M5_head_to_table_mm": 0.7,
+  "beam_variants": [
+    {
+      "length_mm": 76,
+      "thickness_mm": 13.5,
+      "fixed_holes_x_mm": [
+        72,
+        87
+      ],
+      "floating_holes_x_mm": [
+        123,
+        138
+      ],
+      "shim_mm": 0.0,
+      "free_beam_to_base_vertical_clearance_mm": 6.8
+    },
+    {
+      "length_mm": 80,
+      "thickness_mm": 12.7,
+      "fixed_holes_x_mm": [
+        70,
+        85
+      ],
+      "floating_holes_x_mm": [
+        125,
+        140
+      ],
+      "shim_mm": 0.8,
+      "free_beam_to_base_vertical_clearance_mm": 6.8
+    }
+  ],
+  "checked": "CAD geometry, screw passage, under-head washer and no parasitic contact. Thread fit, actual bore depth, accuracy and corner loading require the physical kit.",
+  "assembly_order": "Install floating-end screws into the beam from above the spider before attaching the deck. Attach deck and spider with the four existing M3 x 12 screws and four M3 nuts while both are off the base. Install the base last through its two bottom counterbores."
+}
